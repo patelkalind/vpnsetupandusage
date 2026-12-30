@@ -174,14 +174,14 @@ After this, browse to https://whatismyipaddress.com/  and take note of this in a
  
 As you can see, the IP address (censored like the previous IP addresses) is assigned to the Netherlands within a VM that was assigned to India in Microsoft Azure. 
 
-The next steps are to observe and note the differences between each website based on its IP address from the host computer, virtual machine, and VPN. Examples of these websites will be shown on a separate page, as the scope of the screenshots is too large to include here. However, these are the examples of the franchises which will be shown on the separate page:
+The next steps are to observe and note the differences between each website based on its IP address from the host computer, virtual machine, and VPN. Examples of these websites will be shown on a separate page, as the scope of the screenshots is too large to include here. However, these are the examples of the franchises that will be shown on the separate page:
 
 
-•	*Domino’s*
-•	*Pizza Hut*
-•	*Disney*
-•	*Subway*
-•	*Taco Bell*
+- *Domino’s*
+- *Pizza Hut*
+- *Disney*
+- *Subway*
+- *Taco Bell*
 
 
 As for all virtual machine activities that were shown in previous labs, be sure to clean up the files in Azure to avoid charges
